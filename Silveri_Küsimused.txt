@@ -10,7 +10,7 @@ Mis valemiga saab kätte sõna „Tere“?
 
 3) Lahtris B2 on eesnimi.
 Mis valemiga saab lisada nime lõppu hüüumärgi (!)?
-
+=B2&"!"
 
 4)Lahtris C4 on sõna „KOOL“.
 Mis valemiga saab muuta teksti väiketähtedeks?
