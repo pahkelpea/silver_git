@@ -2,7 +2,7 @@ Kirjuta oma nimi: Ralf Laarmaa
 
 1) Lahtris C2 on antud isikukood.
 Mis valemiga saab leida isiku sünnipäeva päev?
-Vastus: =KESK(C2;6;2)
+Vastus: =MID(C2;6;2)
 
 2) Lahtris A1 on tekst „Tere maailm“.
 Mis valemiga saab kätte sõna „Tere“?
