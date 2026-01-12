@@ -5,7 +5,7 @@ Mis valemiga saab leida isiku sünnipäeva päev?
 =ÕIGE.KOHT(C2; 1; 7; 2)
 2) Lahtris A1 on tekst „Tere maailm“.
 Mis valemiga saab kätte sõna „Tere“?
-
+=VASAKPAREJA("Tere maailm"; LEIA(" "; "Tere maailm") - 1)
 3) Lahtris B2 on eesnimi.
 Mis valemiga saab lisada nime lõppu hüüumärgi (!)?
 
