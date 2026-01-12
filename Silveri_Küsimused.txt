@@ -6,6 +6,7 @@ Mis valemiga saab leida isiku sünnipäeva päev?
 
 2) Lahtris A1 on tekst „Tere maailm“.
 Mis valemiga saab kätte sõna „Tere“?
+=LEFT(A1;4)
 
 3) Lahtris B2 on eesnimi.
 Mis valemiga saab lisada nime lõppu hüüumärgi (!)?
