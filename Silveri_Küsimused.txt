@@ -11,7 +11,7 @@ Mis valemiga saab lisada nime lõppu hüüumärgi (!)?
 =A1&"!"
 4)Lahtris C4 on sõna „KOOL“.
 Mis valemiga saab muuta teksti väiketähtedeks?
-
+=LOWER(C4)
 5) Lahtris D5 on tekst „Excel“.
 Mis valemiga saab teada, mitu tähte sõnas on?
 
