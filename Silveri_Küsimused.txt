@@ -1,4 +1,4 @@
-Kirjuta oma nimi:
+Kirjuta oma nimi:Ermo Maasik.
 
 1) Lahtris C2 on antud isikukood.
 Mis valemiga saab leida isiku sünnipäeva päev?
