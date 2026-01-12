@@ -2,7 +2,7 @@ Kirjuta oma nimi:Rasmus Küttim
 
 1) Lahtris C2 on antud isikukood.
 Mis valemiga saab leida isiku sünnipäeva päev?
-
+=ÕIGE.KOHT(C2; 1; 7; 2)
 2) Lahtris A1 on tekst „Tere maailm“.
 Mis valemiga saab kätte sõna „Tere“?
 
