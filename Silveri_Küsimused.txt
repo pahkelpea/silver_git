@@ -1,16 +1,20 @@
-Kirjuta oma nimi:
+Kirjuta oma nimi: Sten Ander
 
 1) Lahtris C2 on antud isikukood.
 Mis valemiga saab leida isiku sünnipäeva päev?
+=left(C2;2;2)
 
 2) Lahtris A1 on tekst „Tere maailm“.
 Mis valemiga saab kätte sõna „Tere“?
 
+
 3) Lahtris B2 on eesnimi.
 Mis valemiga saab lisada nime lõppu hüüumärgi (!)?
 
+
 4)Lahtris C4 on sõna „KOOL“.
 Mis valemiga saab muuta teksti väiketähtedeks?
+
 
 5) Lahtris D5 on tekst „Excel“.
 Mis valemiga saab teada, mitu tähte sõnas on?
