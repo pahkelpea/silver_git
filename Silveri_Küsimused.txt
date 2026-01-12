@@ -2,6 +2,7 @@ Kirjuta oma nimi: Marat
 
 1) Lahtris C2 on antud isikukood.
 Mis valemiga saab leida isiku sünnipäeva päev?
+Vastus: =MID(B3;4;4)
 
 2) Lahtris A1 on tekst „Tere maailm“.
 Mis valemiga saab kätte sõna „Tere“?
