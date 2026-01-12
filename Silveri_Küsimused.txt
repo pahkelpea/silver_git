@@ -18,6 +18,6 @@ Mis valemiga saab muuta teksti väiketähtedeks?
 
 5) Lahtris D5 on tekst „Excel“.
 Mis valemiga saab teada, mitu tähte sõnas on?
-
+=len(D5)
 
 
