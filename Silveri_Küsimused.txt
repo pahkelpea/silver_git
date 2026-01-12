@@ -18,6 +18,4 @@ Vastus: =LOWER(C4)
 
 5) Lahtris D5 on tekst „Excel“.
 Mis valemiga saab teada, mitu tähte sõnas on?
-
-
-
+Vastus: =LEN(D5)
